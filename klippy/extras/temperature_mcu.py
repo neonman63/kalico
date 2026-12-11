@@ -110,6 +110,7 @@ class PrinterTemperatureMCU:
             ("gd32e230x8", self.config_gd32e230x8),
             ("gd32f303xe", self.config_gd32f303xe),
             ("gd32f303xb", self.config_gd32f303xb),
+            ("gd32f303", self.config_gd32f303xb),
             ("", self.config_unknown),
         ]
         for name, func in cfg_funcs:
